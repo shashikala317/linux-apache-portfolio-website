@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My info</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:rgb(244, 204, 204) ;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        header{
+            background-color: #f5b0b0;
+            padding: 15px;
+            text-align: center;
+        }
+
+        section{
+            background-color: rgb(245, 234, 234);
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 5px;
+            text-decoration: none;
+            color: rgb(191, 202, 202);
+            padding: 8px 15px;
+            background: #a23434;
+            border-radius: 5px;
+        }
+
+        nav a:hover{         
+            background-color: red;
+        }
+        .sub{
+            color: chocolate;
+        }
+        h2{
+            color: deeppink;
+        }
+        *{
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1 style="color: darkred;">welcome to my portfolio</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main> 
+    <section id="about">
+        <h2>shashi</h2>
+
+        <p>I am a cloud engineer,i have knowledge on linux, AWS, Devops</p>
+        <p>I am currently learing devops</p>
+        <p>I completed my B.tech <em>sai rajeswari institute of technology.</em></p>
+        <p>I have learnt cloud from <br>Besant Technologies</br></p>
+        <p>you can <strong>click here </strong>to checkout i have leart aws, linux.</p>
+
+        </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ol>
+            <li>Linux</li>
+            <li>Aws</li>
+            <li>Python</li>
+            <li>SQL</li>
+        </ol>
+    </section>
+
+    <section id="hobbies">
+        <h2>Hobbies</h2>
+        <table border="1">
+            <tr>
+                <th>Sl.no</th>
+                <th>Name</th> 
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Drawing</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>cooking</td>
+            </tr>
+
+        </table>
+    </section>
+
+    <section id="projects" >
+     	<h2>My Projects</h2>
+
+	<div>
+    		<h3>AWS Serverless Student Management API</h3>
+    		<p>Built using AWS Lambda, API Gateway, Amazon RDS (MySQL), Python, IAM, VPC, Git & GitHub.</p>
+
+   	 	<a href="https://github.com/shashikala317/aws-lamda-rds-project" target="_blank">
+        	View Project on GitHub
+   	 	</a>
+	</div>
+
+	<br>
+
+	<div>
+   		 <h3>AWS Infrastructure Provisioning using Terraform</h3>
+   		 <p>Provisioned AWS infrastructure using Terraform (HCL), including VPC, EC2, and Security Groups.</p>
+
+   		 <a href="https://github.com/shashikala317" target="_blank">
+       		 View Project on GitHub
+   		 </a>
+	</div>
+
+    </section>
+
+    <section id="contact">
+        <h2>contact Me</h2>
+        <p>Feel to get in touch with using the form below</p>
+
+        <form action="">
+            <label for="name">Name:</label>
+            <input type="text">
+
+            <br>
+            <label for="email">Email:</label>
+            <input type="email">
+            <br>
+                
+            <br>
+
+            <b>choose your Gender:</b>
+            <input type="radio" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" value="female">
+            <label for="female">Female</label>
+            
+            <br>
+
+            <b>Select your Choose:</b>
+            <input type="checkbox" id="coding" value="coding">
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="reading" value="reading">
+            <label for="reading">Reading</label>
+
+            <br>
+
+            <label for="bio">Bio (up to 200 characters):</label>  
+            <input type="text">
+
+            <br>
+
+            <button type="submit" style="color: crimson;">Submit</button>
+            
+        </form>
+
+    </section>
+
+ </main>
+
+    
+    
+    
+<footer style="text-align:center; padding:10px; background:#f5b0b0; color:white;">
+    © 2026 Shashi Portfolio
+</footer>
+
+
+        
+</body>
+</html>
+
